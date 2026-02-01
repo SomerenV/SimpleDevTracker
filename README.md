@@ -1,0 +1,1 @@
+It's all self explanatory, except one thing: right clicking an item or subitem will allow you to delete it. You can also only have one tracker active, but you can always export and import data from other projects. 
